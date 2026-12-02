@@ -1,36 +1,229 @@
-🚀 Introducing GreenLeaf – Fitness Center Management System💚
+# 🌿 GreenLeaf Fitness Center – Gym Management System
 
-I'm excited to share my latest software development project, GreenLeaf Fitness Center Management System, developed using Java (Swing) and MySQL.
+A modern desktop-based Gym Management System developed using **Java Swing, NetBeans IDE, and MySQL**. GreenLeaf Fitness Center is designed to simplify daily gym operations through an intuitive user interface, centralized database management, and role-based access control.
 
-This application is designed to simplify and streamline the day-to-day operations of a fitness center through an integrated management solution.
+---
 
-✨ Key Features:
+## 📌 Project Overview
 
-🔐 Role-Based Login – Provide secure login access with different permissions for each user role.
+GreenLeaf Fitness Center is a Java-based desktop application that helps gym administrators and staff efficiently manage members, trainers, workout sessions, equipment, payments, and staff payroll.
 
-👥 Member Management – Register, update, search, and manage gym members.
+The system features a modern dark-themed UI with green accents, interactive dashboards, data management tools, and database integration.
 
-🏋️ Trainer Management – Manage trainer profiles, specializations, fees, and member assignments.
+## ✨ Key Features
 
-📅 Training Session Management – Schedule and manage training sessions.
+### 📊 Dashboard
+- Overview of total gym members.
+- Active member statistics.
+- New member statistics.
+- Trainer statistics.
+- Session and revenue summaries.
+- Monthly revenue and membership charts.
+- Real-time date and clock display.
 
-💳 Payment Management – Manage member payments, automatically calculate totals, and generate payment bills.
+### 👥 Member Management
+- Register new gym members.
+- View and search member records.
+- Update member information.
+- Delete member records.
+- Manage member profile photos.
+- Track member activity status.
 
-💰 Staff Payroll Management – Manage staff salary payments.
+### 🏋️ Trainer Management
+- Manage trainer profiles.
+- Manage trainer specializations.
+- Set trainer session fees.
+- Track trainer availability and status.
+- Assign members to trainers.
 
-📊 Dashboard & Analytics – View important fitness center statistics and operational information.
+### 📅 Session Management
+- Schedule training sessions.
+- Select members and trainers.
+- Manage session types.
+- Prevent duplicate session bookings.
+- Validate member activity before booking.
 
-🛠️ Technologies Used:
-- Java
-- Java Swing
-- MySQL
-- Object-Oriented Programming (OOP)
-- NetBeans IDE
+### 🛠️ Equipment Management
+- Manage gym equipment.
+- Track equipment quantities.
+- Record maintenance costs.
+- Assign responsible trainers.
 
-Through this project, I gained valuable hands-on experience in desktop application development, database management, CRUD operations, authentication, and role-based access control.
+### 💳 Payment Management
+- Manage member payments.
+- Record session and equipment charges.
+- Support multiple payment methods.
+- Generate payment bills.
+- View payment records.
 
-This project has been a great learning experience, helping me strengthen my software development, problem-solving, and technical skills.
+### 👨‍💼 Staff Management
+- Manage staff profiles.
+- Manage staff roles.
+- Maintain staff login information.
+- Manage staff profile images.
+- Role-based access permissions.
 
-Looking forward to learning more and building more exciting projects! 🚀
+### 💰 Staff Payroll
+- Manage staff salary payments.
+- View payroll records.
+- Track payment information.
 
-<img width="1280" height="657" alt="image" src="https://github.com/user-attachments/assets/3e5e0af1-6654-4263-ad62-9dd4184e4d76" />
+### 🔐 Security & Access Control
+- User authentication.
+- Role-based access control.
+- Restricted access to administrative functions.
+- Permission-based dashboard navigation.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Java 17 | Core programming language |
+| Java Swing | Desktop GUI development |
+| NetBeans IDE | Development environment |
+| MySQL | Relational database |
+| JDBC | Database connectivity |
+| MySQL Connector/J 8.0.33 | MySQL connectivity |
+| Java AWT | UI customization and graphics |
+
+---
+
+## 🎨 UI / UX
+
+- Modern dark-themed interface.
+- Green accent color scheme.
+- Custom reusable Swing components.
+- Interactive dashboard.
+- Custom tables and form controls.
+- Data visualization and charts.
+- Responsive navigation layout.
+
+---
+
+## 📂 Project Structure
+
+```text
+Gym Management System/
+│
+├── src/
+│   ├── database/
+│   │   ├── AppUser.java
+│   │   ├── Db.java
+│   │   ├── ImageStore.java
+│   │   ├── MySQL.java
+│   │   └── Util.java
+│   │
+│   ├── gui/
+│   │   ├── Login.java
+│   │   ├── Dashboard.java
+│   │   ├── Main.java
+│   │   ├── CrudPanel.java
+│   │   ├── MemberReg.java
+│   │   ├── TrainerDetails.java
+│   │   ├── LiveSessions.java
+│   │   ├── Assert.java
+│   │   ├── Payments.java
+│   │   ├── MemberPayments.java
+│   │   ├── StaffHub.java
+│   │   └── StaffPayments.java
+│   │
+│   └── ui/
+│       ├── Charts.java
+│       ├── DataTable.java
+│       ├── DatePicker.java
+│       ├── ImagePicker.java
+│       ├── MonthView.java
+│       ├── Painters.java
+│       ├── Theme.java
+│       └── Widgets.java
+│
+├── nbproject/
+├── dist/
+├── image_columns.sql
+├── trainer_gender.sql
+└── manifest.mf
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Requirements
+
+Make sure you have installed:
+
+- Java Development Kit (JDK) 17 or later.
+- NetBeans IDE.
+- MySQL Server.
+- MySQL Connector/J 8.0.33 or compatible version.
+
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/ShubanathNarampanawa/GreenLeaf-Fitness-System.git
+```
+
+### 3. Open the Project
+
+1. Open NetBeans IDE.
+2. Select **File → Open Project**.
+3. Navigate to the cloned project folder.
+4. Select the Gym Management System project.
+5. Open the project.
+
+
+### 4. Add MySQL Connector
+
+Make sure MySQL Connector/J is added to the project's libraries and classpath.
+
+### 5. Run the Application
+
+1. Open the project in NetBeans.
+2. Locate `gui.Login.java`.
+3. Right-click the file.
+4. Select **Run File**.
+
+---
+
+## 🗄️ Database
+
+**Database Name:** `greenleaf`
+
+The application uses MySQL for storing and managing gym-related information.
+
+The database schema must be created or imported separately before running the application.
+
+---
+
+## 🚀 Future Improvements
+
+- Online membership registration.
+- Email and SMS notifications.
+- Advanced analytics and reporting.
+- Automated membership renewal reminders.
+- Cloud-based database integration.
+- Mobile application integration.
+
+---
+
+## 👨‍💻 Developer
+
+**Shubanath Narampanawa**
+
+AI Engineer | Software Developer | Cybersecurity Enthusiast
+
+- GitHub: [ShubanathNarampanawa](https://github.com/ShubanathNarampanawa)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/shubanath-narampanawa-67a991313/)
+- Instagram: [@migara_narampanawa](https://www.instagram.com/migara_narampanawa/)
+
+---
+
+## 📄 License
+
+This project is developed for educational and portfolio purposes.
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
