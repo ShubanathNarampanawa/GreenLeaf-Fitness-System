@@ -2,6 +2,9 @@
 
 A modern desktop-based Gym Management System developed using **Java Swing, NetBeans IDE, and MySQL**. GreenLeaf Fitness Center is designed to simplify daily gym operations through an intuitive user interface, centralized database management, and role-based access control.
 
+<img width="1280" height="657" alt="image" src="https://github.com/user-attachments/assets/3b8bf549-b13a-4112-9729-4f5daa38b906" />
+
+
 ---
 
 ## 📌 Project Overview
