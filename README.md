@@ -211,18 +211,6 @@ The database schema must be created or imported separately before running the ap
 
 ---
 
-## 👨‍💻 Developer
-
-**Shubanath Narampanawa**
-
-AI Engineer | Software Developer | Cybersecurity Enthusiast
-
-- GitHub: [ShubanathNarampanawa](https://github.com/ShubanathNarampanawa)
-- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/shubanath-narampanawa-67a991313/)
-- Instagram: [@migara_narampanawa](https://www.instagram.com/migara_narampanawa/)
-
----
-
 ## 📄 License
 
 This project is developed for educational and portfolio purposes.
