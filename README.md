@@ -176,7 +176,6 @@ git clone https://github.com/ShubanathNarampanawa/GreenLeaf-Fitness-System.git
 4. Select the Gym Management System project.
 5. Open the project.
 
-
 ### 4. Add MySQL Connector
 
 Make sure MySQL Connector/J is added to the project's libraries and classpath.
@@ -197,17 +196,6 @@ Make sure MySQL Connector/J is added to the project's libraries and classpath.
 The application uses MySQL for storing and managing gym-related information.
 
 The database schema must be created or imported separately before running the application.
-
----
-
-## 🚀 Future Improvements
-
-- Online membership registration.
-- Email and SMS notifications.
-- Advanced analytics and reporting.
-- Automated membership renewal reminders.
-- Cloud-based database integration.
-- Mobile application integration.
 
 ---
 
